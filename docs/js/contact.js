@@ -1,3 +1,18 @@
+/* Independent backup copy of every lead submission (Cloudflare Worker + D1).
+   Fire-and-forget: never awaited, never throws. Call window.backupLead(form, data) FIRST in the submit handler. */
+(function () {
+  var URL_ = "https://lead-backup.luke-04c.workers.dev/v1/lead";
+  var SITE = "tagaroom";
+  window.backupLead = function (form, data) {
+    try {
+      var body = JSON.stringify({ site: SITE, form: form, page: location.href, client_ts: new Date().toISOString(), data: data });
+      var beacon = function () { try { navigator.sendBeacon && navigator.sendBeacon(URL_, new Blob([body], { type: "text/plain;charset=UTF-8" })); } catch (e) {} };
+      try {
+        fetch(URL_, { method: "POST", body: body, keepalive: body.length < 60000, mode: "cors", credentials: "omit", headers: { "Content-Type": "text/plain;charset=UTF-8" } }).catch(beacon);
+      } catch (e) { beacon(); }
+    } catch (e) {}
+  };
+})();
 // Contact Us: form validation and sending, FAQ accordion.
 (() => {
   'use strict';
@@ -81,6 +96,8 @@
       error.textContent = defaultError;
       if (!validate()) return;
       const data = Object.fromEntries(fields.map(n => [n, field(n).value]));
+      // Independent lead backup copy (fire-and-forget), before the Turnstile wait and /api/contact. Honeypot-filled posts skipped.
+      if (window.backupLead && !form.elements.website.value) window.backupLead('contact', data);
       const btn = form.querySelector('button[type="submit"]');
       const label = btn.textContent;
       if (!CFG.contactEndpoint) { location.href = mailto(data); done(); return; }
