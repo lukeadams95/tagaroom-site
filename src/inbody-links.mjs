@@ -7,6 +7,26 @@
 import { esc } from './lib/dc.mjs';
 
 export const IN_BODY_LINKS = {
+  'blog/winter-pack-outs-after-burst-pipes-labeling-contents.html': [
+    ["n Box Content Labels, ", "Box Content Labels", "shop/box-content-labels.html"],
+    ["e Alert Labels f", "Alert Labels", "shop/alert-labels.html"],
+    ["f our restoration companies page,", "restoration companies", "for/restoration-companies.html"],
+    [" Color Coding Labels ", "Color Coding Labels", "shop/color-coding-labels.html"],
+    [" Box Content Labels ", "Box Content Labels", "shop/box-content-labels.html"],
+    ["Alert Labels m", "Alert Labels", "shop/alert-labels.html"],
+    [" Moving Label Systems ", "Moving Label Systems", "shop/moving-label-systems.html"],
+    ["n our restoration companies page.", "restoration companies", "for/restoration-companies.html"],
+    ["h Color Coding Labels, ", "Color Coding Labels", "shop/color-coding-labels.html"],
+    [" Alert Labels,", "Alert Labels", "shop/alert-labels.html"],
+    [" Moving Label Systems.", "Moving Label Systems", "shop/moving-label-systems.html"],
+    ["e our restoration companies page ", "restoration companies", "for/restoration-companies.html"],
+    ["e restoration companies p", "restoration companies", "for/restoration-companies.html"],
+    ["p Color Coding Labels, ", "Color Coding Labels", "shop/color-coding-labels.html"],
+    [" Alert Labels.", "Alert Labels", "shop/alert-labels.html"],
+  ],
+  'for/restoration-companies.html': [
+    ["Pack-outs involve multiple techs, storage and long timelines.", "Pack-outs", "blog/winter-pack-outs-after-burst-pipes-labeling-contents.html"],
+  ],
   'blog/packing-holiday-decorations-so-next-year-is-easy.html': [
     ["TAG-A-ROOM box content labels are made for that.", "box content labels", "shop/box-content-labels.html"],
     ["Shop box content labels", "Shop box content labels", "shop/box-content-labels.html"],
