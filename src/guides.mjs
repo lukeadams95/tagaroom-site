@@ -554,3 +554,99 @@ export const numberedBoxInventory = {
     ]
   }
 };
+
+// CP-204 (Content FINAL 2026-11-30): use-case page for families moving over winter break.
+export const movingWithKidsWinterBreak = {
+  "out": "moving-with-kids-over-winter-break.html",
+  "title": "Moving With Kids Over Winter Break: Color-Coded Labels | TAG-A-ROOM",
+  "description": "Let each kid pick a room color, pack a labeled first-night box, and use content labels so toys and school things are easy to find before the new semester.",
+  "crumb": "Moving With Kids",
+  "h1": "Moving With Kids Over Winter Break: Color-Coded Labels for Kids' Rooms",
+  "byline": "From the TAG-A-ROOM team. Our color-coded labels are made in the USA.",
+  "image": "assets/color-coding.webp",
+  "tldr": "Winter break is when a lot of families finally make the move. School is out, the calendar is open, and the new place has to be livable before the semester starts. The kids' rooms are where the chaos usually shows up first: toys in one box, clothes in another, and a backpack nobody can find on the first Monday back.",
+  "intro": [
+    ["img", { "src": "assets/color-coding.webp", "alt": "TAG-A-ROOM color coding labels on moving boxes", "w": 1442, "h": 1091 }],
+    ["p", ["TAG-A-ROOM is a color-coded labeling system made in the USA and designed by real movers. The idea is simple. Give each room one color, and anyone can place a box by color without asking. Add ", { "a": "Box Content Labels", "href": "shop/box-content-labels.html" }, " to say what is inside, and the kids' stuff stops being a mystery."]],
+    ["p", [{ "a": "Shop Color Coding Labels", "href": "shop/color-coding-labels.html" }, " | ", { "a": "See DIY Family Packs", "href": "for/diy-families.html" }]]
+  ],
+  "sections": [
+    {
+      "h": "Let each kid pick a color",
+      "body": [
+        ["p", ["Kids move better when they have a say. Let each one choose the color for their room, then stick with it. Every box that belongs in that room gets a ", { "a": "Color Coding Label", "href": "shop/color-coding-labels.html" }, " in that color, and your helpers can read it from across the room."]],
+        ["p", "A few rules that keep it working:"],
+        ["ul", [
+          "One color per room. If two kids share a room, they share one color.",
+          "Label the sides of each box as you pack, not the top, so you can read them when they are stacked.",
+          "Put one sample label on the new room's door before the truck arrives, so everyone knows which color goes where.",
+          "Make the color map before you start packing. It takes five minutes and saves hours."
+        ]],
+        ["p", ["If you are packing the whole house, ", { "a": "Moving Label Systems", "href": "shop/moving-label-systems.html" }, " cover every room, box and item in one set. You can also buy color labels and content labels separately if that is all you need."]]
+      ]
+    },
+    {
+      "h": "The first-night box",
+      "body": [
+        ["p", "Every kid should have one box they can find at 9 p.m. in a house that is full of other boxes. Pajamas, a toothbrush, a change of clothes, and the stuffed animal that has to be in the room. Give it the room color, then write what is inside on a Box Content Label."],
+        ["p", "\"Maya, first night: pajamas, bear, school folder\" is useful. \"Kids stuff\" is not."],
+        ["p", "Keep these boxes in the car or in the first room you unload, not on the truck behind the couch."],
+        ["img", { "src": "assets/box-content.webp", "alt": "TAG-A-ROOM box content labels", "w": 1317, "h": 1194 }]
+      ]
+    },
+    {
+      "h": "School things",
+      "body": [
+        ["p", "Winter break ends fast. If the semester starts a few days after you move, treat school things like the first-night box: backpack, folders, charger, whatever has to be ready on the first morning back. Put them in their own box in the room color, label the contents, and keep it where you can see it."],
+        ["p", "If the kids are changing schools, add anything the new school asked you to bring on the first day."]
+      ]
+    },
+    {
+      "h": "Let helpers help",
+      "body": [
+        ["p", "Friends and family are happy to pitch in on a winter-break move, but they cannot read your mind. With one color per room, anyone can place boxes by color without asking. You do not have to stop every five minutes to answer \"where does this go?\""],
+        ["p", "That also works for kids. A younger child can carry a lightweight box to the room with the matching color. It gives them a job, and it keeps them out from under everyone's feet."],
+        ["p", "Kahla Lewis, a customer, wrote: \"Moving cross country is not easy, but with the color-coded labels it was a breeze to stay organized.\""]
+      ]
+    },
+    {
+      "h": "Winter moves",
+      "body": [
+        ["p", "Cold weather adds its own mess: boots, coats, wet floors, and short days. A few small things help."],
+        ["ul", [
+          "Label a \"coats and boots\" box and open it first.",
+          "Keep the first-night box and the school box together so you only look in one place.",
+          "Unpack the kids' rooms before the living room. A familiar bed and a few favorite things make a new house feel less strange."
+        ]],
+        ["p", ["For more winter ideas, read ", { "a": "our color-coded packing plan for moving in winter", "href": "blog/moving-in-winter-tips-color-coded-packing-plan.html" }, " and ", { "a": "moving tip: the essentials box", "href": "blog/moving-tip-essentials-box.html" }, "."]]
+      ]
+    },
+    {
+      "h": "Common questions",
+      "body": [
+        ["faq", [
+          ["Can each kid have their own room color?", "Yes, as long as each room has only one color. Let them pick it, then label every box for that room in that color."],
+          ["What about a first-night box?", ["Give it the room color and write the contents on a ", { "a": "Box Content Label", "href": "shop/box-content-labels.html" }, " so you can find it in the stack."]],
+          ["Where do helpers put the boxes?", ["By color. Anyone can place boxes by color without asking. The ", { "a": "DIY families page", "href": "for/diy-families.html" }, " explains the whole system."]],
+          ["Are the labels made in the USA?", "Yes. TAG-A-ROOM labels are made in the USA and designed by real movers."],
+          ["Do I need a full system or just labels?", ["It depends on the move. ", { "a": "Moving Label Systems", "href": "shop/moving-label-systems.html" }, " give you everything for a whole house. Color Coding Labels and Box Content Labels are available on their own."]]
+        ]]
+      ]
+    },
+    {
+      "h": "Get the kids' rooms labeled before the semester starts",
+      "body": [
+        ["p", ["If you are moving with kids over winter break, start with ", { "a": "Color Coding Labels", "href": "shop/color-coding-labels.html" }, " and ", { "a": "Box Content Labels", "href": "shop/box-content-labels.html" }, ", or go straight to ", { "a": "Moving Label Systems", "href": "shop/moving-label-systems.html" }, ". One color per room, a labeled first-night box, and school things you can actually find."]]
+      ]
+    }
+  ],
+  "cta": ["Shop Color Coding Labels", "shop/color-coding-labels.html"],
+  "itemList": {
+    "name": "TAG-A-ROOM labels for moving with kids",
+    "items": [
+      ["Color Coding Labels", "shop/color-coding-labels.html"],
+      ["Box Content Labels", "shop/box-content-labels.html"],
+      ["Moving Label Systems", "shop/moving-label-systems.html"]
+    ]
+  }
+};

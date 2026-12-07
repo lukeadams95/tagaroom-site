@@ -7,6 +7,13 @@
 import { esc } from './lib/dc.mjs';
 
 export const IN_BODY_LINKS = {
+  // CP-204 (Dec 7, 2026): links to the moving-with-kids page
+  'blog/moving-tip-essentials-box.html': [
+    ["everything you need for your first night and morning in your new space.", "first night", "moving-with-kids-over-winter-break.html"],
+  ],
+  'for/diy-families.html': [
+    ["A calmer move for the whole family.", "whole family", "moving-with-kids-over-winter-break.html"],
+  ],
   'blog/winter-pack-outs-after-burst-pipes-labeling-contents.html': [
     ["n Box Content Labels, ", "Box Content Labels", "shop/box-content-labels.html"],
     ["e Alert Labels f", "Alert Labels", "shop/alert-labels.html"],
@@ -81,6 +88,7 @@ export const IN_BODY_LINKS = {
     ['You can also browse all of our marketing gifts for loan officers, realtors and moving companies.', 'marketing gifts', 'shop/marketing-gifts.html'],
   ],
   'blog/moving-in-winter-tips-color-coded-packing-plan.html': [
+    ["Kitchen, primary bedroom, kids' rooms, bathroom, living room, garage.", "kids' rooms", "moving-with-kids-over-winter-break.html"],
     ["Color tells the crew where a box goes. A content label tells you what's in it when you're unpacking. Our box content labels cover everyday categories like dishes, linens, books, toys and electronics, and the Packing Content Labels 190 Total Labels pack gives you a mix in one set.", "box content labels", "shop/box-content-labels.html"],
     ["Fragile, heavy, open first, don't load. Our alert labels let you mark these so they get the right handling in a busy, slippery move.", "alert labels", "shop/alert-labels.html"],
     ["If you want everything in one place, the Tag-A-Room Move By Color Labeling System 350 Count and the Smooth Move 500 Color Coded Moving Labels sets are built for a full-house move. You can browse all of them on our moving label systems page.", "moving label systems", "shop/moving-label-systems.html"],
