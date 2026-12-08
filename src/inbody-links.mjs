@@ -7,6 +7,28 @@
 import { esc } from './lib/dc.mjs';
 
 export const IN_BODY_LINKS = {
+  // CP-104 (Dec 8, 2026): link to the professional movers winter blog
+  'blog/why-labeling-boxes-by-room-makes-your-move-faster-and-easier.html': [
+    ["For professional movers, the labeling system helps them do their job more efficiently, ensuring everything is in its place when they finish unloading.", "professional movers", "blog/professional-movers-color-coded-labels-winter-moves.html"],
+  ],
+  // CP-104 (Dec 8, 2026): in-body links of the new professional movers winter post
+  'blog/professional-movers-color-coded-labels-winter-moves.html': [
+    ["Color tells the crew where the box goes. Box Content Labels tell the customer what's in it when they unpack.", "Box Content Labels", "shop/box-content-labels.html"],
+    ["Color Coding Labels are bright room colors a crew can read from across the house.", "Color Coding Labels", "shop/color-coding-labels.html"],
+    ["Alert Labels cover the boxes that need different handling: open first, do not load, fragile, caution.", "Alert Labels", "shop/alert-labels.html"],
+    ["If you'd like to talk about custom branded packs or a bulk order, contact us.", "contact us", "contact.html"],
+    ["If you're setting up a color-coded process for your crews, start with our professional mover packs.", "professional mover packs", "shop/professional-movers.html"],
+    ["Moving Label Systems are the complete color-coded system for labeling every room, box, and item once.", "Moving Label Systems", "shop/moving-label-systems.html"],
+    // (The first "Color Coding Labels" here is already linked by the entry above once rendered; match the next two.)
+    [", Box Content Labels, and Alert Labels separately.", "Box Content Labels", "shop/box-content-labels.html"],
+    ["You can also pick up Color Coding Labels,", "Color Coding Labels", "shop/color-coding-labels.html"],
+    ["and Alert Labels separately.", "Alert Labels", "shop/alert-labels.html"],
+    ["For more on how TAG-A-ROOM works for moving companies, see our page for professional movers.", "for professional movers", "for/professional-movers.html"],
+    ["If you want a homeowner-facing version of this to share with self-pack customers, send them our winter moving color-coded packing plan.", "winter moving color-coded packing plan", "blog/moving-in-winter-tips-color-coded-packing-plan.html"],
+    ["Yes. We make custom branded packs. Contact us to talk about a custom or bulk order.", "Contact us", "contact.html"],
+    ["Shop mover packs or contact us about custom branded packs.", "Shop mover packs", "shop/professional-movers.html"],
+    ["or contact us about custom branded packs.", "contact us", "contact.html"],
+  ],
   // CP-204 (Dec 7, 2026): links to the moving-with-kids page
   'blog/moving-tip-essentials-box.html': [
     ["everything you need for your first night and morning in your new space.", "first night", "moving-with-kids-over-winter-break.html"],
@@ -63,6 +85,8 @@ export const IN_BODY_LINKS = {
     ['He created a color-coded label system that kept boxes and furniture organized, cut down on misplaced items and saved customers time and money.', 'color-coded label', 'shop/color-coding-labels.html'],
   ],
   'for/professional-movers.html': [
+    // CP-104 (Dec 8, 2026): link to the professional movers winter blog
+    ["Unclear box markings slow crews down, cause boxes to be moved twice and lead to customer complaints and callbacks.", "slow crews down", "blog/professional-movers-color-coded-labels-winter-moves.html"],
     ['Label systems for professional movers, straight from our store.', 'Label systems', 'shop/moving-label-systems.html'],
   ],
   'blog/moving-tip-label-strategically.html': [
@@ -88,6 +112,8 @@ export const IN_BODY_LINKS = {
     ['You can also browse all of our marketing gifts for loan officers, realtors and moving companies.', 'marketing gifts', 'shop/marketing-gifts.html'],
   ],
   'blog/moving-in-winter-tips-color-coded-packing-plan.html': [
+    // CP-104 (Dec 8, 2026): link to the professional movers winter blog
+    ["When every box says where it goes at a glance, the crew moves faster and nobody stands around holding a box in the cold.", "the crew moves faster", "blog/professional-movers-color-coded-labels-winter-moves.html"],
     ["Kitchen, primary bedroom, kids' rooms, bathroom, living room, garage.", "kids' rooms", "moving-with-kids-over-winter-break.html"],
     ["Color tells the crew where a box goes. A content label tells you what's in it when you're unpacking. Our box content labels cover everyday categories like dishes, linens, books, toys and electronics, and the Packing Content Labels 190 Total Labels pack gives you a mix in one set.", "box content labels", "shop/box-content-labels.html"],
     ["Fragile, heavy, open first, don't load. Our alert labels let you mark these so they get the right handling in a busy, slippery move.", "alert labels", "shop/alert-labels.html"],
