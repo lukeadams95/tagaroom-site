@@ -41,6 +41,8 @@ a:hover{color:#014F8A}
   <div style="display:flex;height:5px;position:relative"><i style="flex:1;background:#FEFA1F"></i><i style="flex:1;background:#FC811C"></i><i style="flex:1;background:#F91055"></i><i style="flex:1;background:#DA019F"></i><i style="flex:1;background:#724DB5"></i><i style="flex:1;background:#01A0D6"></i><i style="flex:1;background:#40D13D"></i><i style="flex:1;background:#DEF306"></i></div>
 </section>
 
+<sc-if value="{{ hasAnswer }}"><section style="background:#fff;padding:clamp(36px,5vw,56px) 24px 0"><div style="max-width:800px;margin:0 auto;text-align:center"><p style="margin:0;font-size:19px;line-height:1.6;color:#2B3846">{{ page.answer }}</p></div></section></sc-if>
+
 <!-- 2 challenge -->
 <sc-if value="{{ hasChallenge }}"><section style="background:#F5F7FA;padding:clamp(48px,7vw,88px) 24px">
   <div style="max-width:800px;margin:0 auto;text-align:center">
@@ -77,6 +79,13 @@ a:hover{color:#014F8A}
     </sc-for>
   </div>
 </section></div>
+
+<sc-if value="{{ hasExtras }}"><sc-for list="{{ extras }}" as="x" hint-placeholder-count="2"><div style="background:{{ x.bg }};padding:clamp(48px,7vw,88px) 24px"><section style="max-width:800px;margin:0 auto">
+  <h2 style="text-transform:uppercase;font-style:italic;font-weight:900;font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 24px;letter-spacing:-.01em;text-align:center">{{ x.h }}</h2>
+  <sc-for list="{{ x.paras }}" as="tx" hint-placeholder-count="2"><p style="margin:0 0 16px;font-size:18px;line-height:1.6;color:#2B3846">{{ tx }}</p></sc-for>
+  <sc-if value="{{ x.hasLinks }}"><ul style="margin:0 0 16px;padding-left:22px;font-size:18px;line-height:1.7;color:#2B3846"><sc-for list="{{ x.links }}" as="l" hint-placeholder-count="3"><li><a href="{{ l.href }}" style="color:#0169B8;font-weight:700;text-decoration:underline">{{ l.t }}</a>{{ l.d }}</li></sc-for></ul></sc-if>
+  <sc-if value="{{ x.hasTail }}"><p style="margin:0 0 16px;font-size:18px;line-height:1.6;color:#2B3846"><sc-for list="{{ x.tail }}" as="s" hint-placeholder-count="3"><sc-if value="{{ s.isLink }}"><a href="{{ s.href }}" style="color:#0169B8;font-weight:700;text-decoration:underline">{{ s.t }}</a></sc-if><sc-if value="{{ s.notLink }}">{{ s.t }}</sc-if></sc-for></p></sc-if>
+</section></div></sc-for></sc-if>
 
 <!-- 5 included -->
 <sc-if value="{{ showIncluded }}"><div style="background:#fff;padding-bottom:clamp(56px,8vw,96px)"><section style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,96px) 24px 0">
@@ -115,6 +124,15 @@ a:hover{color:#014F8A}
       </figure>
     </sc-for>
   </div>
+</section></div></sc-if>
+
+<sc-if value="{{ hasFaq }}"><div style="background:#fff;padding:clamp(56px,8vw,96px) 24px"><section id="faq" style="max-width:800px;margin:0 auto">
+  <h2 style="text-transform:uppercase;font-style:italic;font-weight:900;font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 24px;letter-spacing:-.01em;text-align:center">Frequently Asked Questions</h2>
+  <sc-for list="{{ faq }}" as="f" hint-placeholder-count="4"><div style="border-top:1px solid #E3E8EE;padding:20px 0"><h3 style="font-weight:800;font-size:20px;line-height:1.25;margin:0 0 8px">{{ f.q }}</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#4A5A6C">{{ f.a }}</p></div></sc-for>
+</section></div></sc-if>
+<sc-if value="{{ hasRelated }}"><div style="background:#F5F7FA;padding:clamp(40px,6vw,64px) 24px"><section style="max-width:800px;margin:0 auto;text-align:center">
+  <h2 style="text-transform:uppercase;font-style:italic;font-weight:900;font-size:clamp(24px,3.4vw,32px);line-height:1.05;margin:0 0 16px;letter-spacing:-.01em">Related Reading</h2>
+  <p style="margin:0;font-size:18px;line-height:1.6;color:#2B3846">{{ page.related.pre }}<a href="{{ page.related.href }}" style="color:#0169B8;font-weight:700;text-decoration:underline">{{ page.related.label }}</a></p>
 </section></div></sc-if>
 
 <!-- 7 other audiences -->
@@ -205,6 +223,12 @@ class Component extends DCLogic {
       hasQuotes: (p.quotes || []).length > 0,
       quotesW: ['900px', '900px', '1000px'][(p.quotes || []).length] || '1240px',
       quotes: (p.quotes || []).map(x => { const short = x[0].length > 180 ? x[0].slice(0, x[0].lastIndexOf(' ', 170)).replace(/[,;:.!]$/, '') + '\u2026' : x[0]; return { body: x[0], short: short, hasMore: short !== x[0], n: x[1], co: x[2] || '' }; }),
+      hasAnswer: !!p.answer,
+      hasExtras: (p.extras || []).length > 0,
+      extras: (p.extras || []).map((x, i) => ({ h: x.h, paras: x.paras || [], bg: i % 2 ? '#F5F7FA' : '#fff', hasLinks: (x.links || []).length > 0, links: (x.links || []).map(l => ({ t: l[0], href: l[1], d: l[2] || '' })), hasTail: (x.tail || []).length > 0, tail: (x.tail || []).map(s => ({ t: s[0], href: s[1] || '', isLink: !!s[1], notLink: !s[1] })) })),
+      hasFaq: (p.faq || []).length > 0,
+      faq: (p.faq || []).map(f => ({ q: f[0], a: f[1] })),
+      hasRelated: !!p.related,
       showBulkPricing: (p.bulkRows || []).length > 0,
       bulkRows: p.bulkRows || [],
       others: AUD.filter((a, i) => i !== p.idx).map((a, i) => ({ t: a.t, href: encodeURI(a.f), c: S[(i + 1) % 8] }))
