@@ -14,6 +14,9 @@ class Component extends DCLogic {
   renderVals() {
     return { data: {
       idx: 0, nav: 'Professional Movers', who: 'Professional Movers', how: 'Movers',
+      metaTitle: 'Color-Coded Moving Labels for Professional and Commercial Movers | TAG-A-ROOM',
+      metaDescription: 'Color-coded labels built by real movers. Load and unload by room on residential and commercial jobs, with custom branded packs for your company. Made in the USA.',
+      answer: 'Professional and commercial movers use TAG-A-ROOM color-coded labels to match every box to its room. Crews load by color and unload straight to the matching room or staging area, so nobody stops to read handwriting. It works on home moves and on office and other commercial jobs, with custom branded packs for your company.',
       headline: 'Faster Moves. Fewer Mix-Ups. Happier Customers.',
       sub: 'A professional labeling system built by movers to load smarter, unload faster and keep every crew on the same page.',
       shop: 'Shop Mover Packs', shopHref: 'Professional%20Movers.dc.html',
@@ -28,7 +31,24 @@ class Component extends DCLogic {
         ['Faster unloading', 'Unload by room or staging area straight from the truck.'],
         ['Custom Branded Packs', 'Use custom logo packs to market your company to Realtors, apartments and the customers you estimate.']
       ],
-      steps: [['Use TAG-A-ROOM labels on your pack jobs', 'Or give self-pack customers a custom branded pack. Custom packs also make a great marketing tool.'], 'Crews load by color', 'Unload straight to the matching room'],
+      steps: [['Use TAG-A-ROOM labels on your pack jobs', 'Or give self-pack customers a custom branded pack. Custom packs also make a great marketing tool.'], ['Crews load by color', 'One color means one room. Whoever is carrying the box can see where it goes.'], ['Unload straight to the matching room', 'On the other end, match the color to the room or staging area and walk the box there.']],
+      extras: [
+        { h: 'Commercial and office moves', paras: [
+          'Not every job is a house. Office and other commercial moves have the same problem on a bigger scale: lots of boxes, lots of rooms, and a crew that may not know the building.',
+          'The same system works. Give each room or area its own color, label as you pack, and let your crew load by color. At the new location, unload straight to the matching room or staging area. A new crew member can follow the colors without stopping to ask.',
+          'If you run a mix of residential and commercial jobs, you can use one process for all of them. That\u2019s the point of a labeling system built by movers: your crews don\u2019t have to learn something new every time the job changes.'
+        ], tail: [['Want to see how this works for a specific kind of job? '], ['Contact us', '/contact'], [' and tell us what you move.']] },
+        { h: 'What to order', paras: [
+          'Start with Mover Packs, the professional packs in the shop. They\u2019re the fastest way to try the system on a pack job.',
+          'Then add what your jobs need from the shop categories:'
+        ], links: [
+          ['Color Coding Labels', '/shop/color-coding-labels'],
+          ['Box Content Labels', '/shop/box-content-labels'],
+          ['Alert Labels', '/shop/alert-labels', ' for boxes that need extra care'],
+          ['Office Labels', '/shop/office-labels', ' for commercial jobs'],
+          ['Shipping Labels', '/shop/shipping-labels']
+        ], tail: [['Browse everything on the '], ['Professional Movers shop page', '/shop/professional-movers'], ['. Need a custom or bulk order? '], ['Contact us', '/contact'], ['.']] }
+      ],
       includedH: 'Packages Designed for Professional Movers',
       storeIntro: 'Label systems for professional movers, straight from our store.',
       storeCat: 196046558,
@@ -37,6 +57,13 @@ class Component extends DCLogic {
         ['Always fast and reliable. Thank you for being a dependable source for such a unique product.', 'Ryan Giles', 'Firefighting\u2019s Finest Moving & Storage'],
         ['Easy ordering, fair prices, shipping also seems fast. We are excited to get this product!', 'All Out Moving & Storage, LLC']
       ],
+      faq: [
+        ['How do I get a whole crew to put boxes in the right room without stopping to read handwriting?', 'Use one color per room. Crews load by color and unload straight to the matching room, so nobody has to read handwriting or ask where a box goes.'],
+        ['Can I put my company logo on the labels?', 'Yes. TAG-A-ROOM offers custom branded packs, so you can market your company to Realtors, apartments and the customers you estimate. Ask about custom branded packs on the Contact page.'],
+        ['Is this for commercial and office moves, or only for homes?', 'It\u2019s the same system either way. Give each room or area its own color, load by color and unload to the matching room or staging area. Office Labels are in the shop for commercial jobs.'],
+        ['How do I order for my crew or place a bulk order?', 'Shop Mover Packs for the professional packs. For a custom or bulk order, use the Contact page and tell us what you need.']
+      ],
+      related: { pre: 'See how moving crews use color coding on cold-weather jobs: ', label: 'How Professional Movers Use Color-Coded Labels to Speed Up Winter Moves', href: '/blog/professional-movers-color-coded-labels-winter-moves' },
       bulkRows: [
         { name: 'Moving Labels 140 Pack', href: '/shop/all-products?product=19315074', p10: '$4.95', p20: '$4.45', p50: '$2.95', p100: '$2.49' },
         { name: 'Move Organizer 132 Count', href: '/shop/all-products?product=583322004', p10: '$4.95', p20: '$3.95', p50: '$2.50', p100: '$1.99' },

@@ -212,7 +212,9 @@ function list() {
     const data = evalVals(d.script).data;
     // Audience pages with a store category show that category's live products.
     const store = data.storeCat ? { scripts: ['js/audience-store.js'], ecwid: 'eager', helmetFrom: ['All Products'] } : {};
-    pages.push({ design: a.design, out: a.out, title: T(a.design), description: data.sub, ...store });
+    // Optional per-page overrides in the design data: metaTitle, metaDescription, and a faq list (FAQPage JSON-LD).
+    const jsonLd = (data.faq || []).length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: data.faq.map(([q, an]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: an } })) } : null;
+    pages.push({ design: a.design, out: a.out, title: data.metaTitle || T(a.design), description: data.metaDescription || data.sub, jsonLd, ...store });
   }
 
   pages.push({
