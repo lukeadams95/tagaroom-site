@@ -179,6 +179,29 @@ function postJsonLd(slug, post) {
 
 const config = { ecwidConfig: ECWID_CONFIG, ecwidStoreId: ECWID_STORE_ID, contactEndpoint: '/api/contact', turnstileSiteKey: '0x4AAAAAAFBNs42qga-3gTfJ', contactEmail: 'info@tagaroom.com', categoryPages: {} };
 
+const MOVING_LABEL_SYSTEMS_SECTION = '<section aria-labelledby="movers-labels-heading" style="background:#F5F7FA;border-bottom:1px solid #E3E8EE;padding:clamp(40px,5.5vw,64px) 24px">\n  <div style="max-width:980px;margin:0 auto">\n    <h2 id="movers-labels-heading" style="margin:0 0 16px;font-style:italic;font-weight:900;font-size:clamp(26px,3.2vw,36px);line-height:1.15;text-transform:uppercase;letter-spacing:-.01em;color:#111111">Moving labels for movers: color-coded kits for moving companies</h2>\n    <p style="margin:0 0 28px;font-size:18px;line-height:1.68;color:#2B3642">Moving companies use our color-coded labels so every box shows which room it belongs in. Give each room a color, label as you pack, and your crew loads and unloads by color without stopping to read handwriting. Order single packs to try it, or buy in bulk and ask about custom branded packs for your company.</p>\n\n    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin:0 0 28px">\n      <div style="background:#fff;border:1px solid #E3E8EE;border-radius:16px;padding:24px">\n        <h3 style="margin:0 0 12px;font-weight:800;font-size:20px;color:#111111">Which kit for which job</h3>\n        <p style="margin:0 0 12px;font-size:16px;line-height:1.65;color:#2B3642">Start with the color-coded room labels, then add the extras your jobs call for. These are the products movers usually reach for:</p>\n        <ul style="margin:0 0 14px;padding-left:20px;font-size:16px;line-height:1.65;color:#2B3642">\n          <li style="margin-bottom:8px"><strong style="color:#111111">Moving Labels 140 Pack</strong> for color-coded room labeling on a full house.</li>\n          <li style="margin-bottom:8px"><strong style="color:#111111">Move Organizer 132 Count</strong> for sorting items before packing (move, pack, donate, trash).</li>\n          <li style="margin-bottom:8px"><strong style="color:#111111">Apartment Moving Labels 60 Count</strong> for apartments and smaller moves.</li>\n          <li style="margin-bottom:8px"><strong style="color:#111111">Packing Content Labels 190</strong> for writing down what\'s inside each box.</li>\n          <li style="margin-bottom:8px"><a href="/shop/alert-labels" style="font-weight:700;text-decoration:underline">Alert labels</a> for boxes that need extra care.</li>\n          <li><a href="/shop/color-coding-labels" style="font-weight:700;text-decoration:underline">Color coding labels</a> when you need more of a single color or want to color code beyond rooms.</li>\n        </ul>\n        <p style="margin:0 0 10px;font-size:16px;line-height:1.65;color:#2B3642">Room labels tell the crew where a box goes. <a href="/shop/box-content-labels" style="font-weight:700;text-decoration:underline">Box content labels</a> tell the customer what\'s in it. Most movers use both.</p>\n        <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">See all the packs built for moving companies on the <a href="/shop/professional-movers" style="font-weight:700;text-decoration:underline">professional movers shop page</a>.</p>\n      </div>\n\n      <div style="display:flex;flex-direction:column;gap:24px">\n        <div style="background:#fff;border:1px solid #E3E8EE;border-radius:16px;padding:24px">\n          <h3 style="margin:0 0 12px;font-weight:800;font-size:20px;color:#111111">How crews use them</h3>\n          <ol style="margin:0 0 14px;padding-left:20px;font-size:16px;line-height:1.65;color:#2B3642">\n            <li style="margin-bottom:8px">Assign a color to each room or staging area at the start of the pack job.</li>\n            <li style="margin-bottom:8px">Label every box with its room color as it\'s packed, and add a content label if the customer wants one.</li>\n            <li style="margin-bottom:8px">Load the truck by color.</li>\n            <li>At the new place, unload straight to the matching room or staging area.</li>\n          </ol>\n          <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">For a closer look at how movers run this on the job, read <a href="/blog/professional-movers-color-coded-labels-winter-moves" style="font-weight:700;text-decoration:underline">how professional movers use color-coded labels to speed up winter moves</a>.</p>\n        </div>\n\n        <div style="background:#fff;border:1px solid #E3E8EE;border-radius:16px;padding:24px">\n          <h3 style="margin:0 0 12px;font-weight:800;font-size:20px;color:#111111">Buying for a moving company</h3>\n          <p style="margin:0 0 12px;font-size:16px;line-height:1.65;color:#2B3642">Our store has quantity breaks at 10, 20, 50 and 100 packs, and custom branded packs start at 25 packs. If you want your logo on the labels for self-pack customers, or you need a custom or bulk order, <a href="/contact" style="font-weight:700;text-decoration:underline">contact us</a>. We\'re available Monday through Friday, 9:00 am to 4:00 pm Central Time.</p>\n          <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">Want the full story on why movers switch to a label system? See <a href="/for/professional-movers" style="font-weight:700;text-decoration:underline">Tag-A-Room for professional movers</a>.</p>\n        </div>\n      </div>\n    </div>\n\n    <div style="background:#fff;border:1px solid #E3E8EE;border-radius:16px;padding:24px">\n      <h3 style="margin:0 0 16px;font-weight:800;font-size:20px;color:#111111">FAQ</h3>\n      <div style="display:flex;flex-direction:column;gap:16px">\n        <div>\n          <h4 style="margin:0 0 6px;font-weight:700;font-size:17px;color:#111111">What labels do professional movers use?</h4>\n          <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">Most use color-coded room labels so the crew can load and unload by color, plus box content labels for what\'s inside and alert labels for boxes that need extra care.</p>\n        </div>\n        <div>\n          <h4 style="margin:0 0 6px;font-weight:700;font-size:17px;color:#111111">Can a moving company order color-coded kits in bulk?</h4>\n          <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">Yes. Our store has quantity breaks at 10, 20, 50 and 100 packs, and custom branded packs start at 25 packs. Contact us for custom or bulk orders.</p>\n        </div>\n        <div>\n          <h4 style="margin:0 0 6px;font-weight:700;font-size:17px;color:#111111">What\'s the difference between room labels and box content labels?</h4>\n          <p style="margin:0;font-size:16px;line-height:1.65;color:#2B3642">Room labels use color to show which room a box goes to. Box content labels list what\'s inside. Room labels help the crew, and content labels help the customer unpack.</p>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>\n';
+const MOVING_LABEL_SYSTEMS_FAQ = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What labels do professional movers use?',
+      acceptedAnswer: { '@type': 'Answer', text: "Most use color-coded room labels so the crew can load and unload by color, plus box content labels for what's inside and alert labels for boxes that need extra care." },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can a moving company order color-coded kits in bulk?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. Our store has quantity breaks at 10, 20, 50 and 100 packs, and custom branded packs start at 25 packs. Contact us for custom or bulk orders.' },
+    },
+    {
+      '@type': 'Question',
+      name: "What's the difference between room labels and box content labels?",
+      acceptedAnswer: { '@type': 'Answer', text: "Room labels use color to show which room a box goes to. Box content labels list what's inside. Room labels help the crew, and content labels help the customer unpack." },
+    },
+  ],
+};
+
 function shopPages() {
   const d = readDesign(fileURLToPath(new URL('../design/All Products.dc.html', import.meta.url)));
   const script = patch(d.script, shopPatches.script);
@@ -186,9 +209,17 @@ function shopPages() {
     const v = evalVals(script, { props: { slug: s.slug } });
     // Ecwid category id → its official page, so store navigation lands on the designed page.
     if (v.catId) config.categoryPages[v.catId] = s.out;
+    const isMovingLabelSystems = s.slug === 'moving-label-systems';
+    const patches = isMovingLabelSystems
+      ? { ...shopPatches, template: [...shopPatches.template, ['<main id="store"', MOVING_LABEL_SYSTEMS_SECTION + '<main id="store"']] }
+      : shopPatches;
     return {
-      design: 'All Products', out: s.out, title: T(v.title), description: v.tagline,
-      props: { slug: s.slug }, state: { featured: [FEATURED_TOKEN] }, patches: shopPatches, scripts: ['js/shop.js'], ecwid: 'eager',
+      design: 'All Products', out: s.out, title: T(v.title),
+      description: isMovingLabelSystems
+        ? 'Moving labels for movers: color-coded label kits for moving companies, plus box content and alert labels. Bulk and custom branded packs available.'
+        : v.tagline,
+      ...(isMovingLabelSystems ? { jsonLd: MOVING_LABEL_SYSTEMS_FAQ } : {}),
+      props: { slug: s.slug }, state: { featured: [FEATURED_TOKEN] }, patches, scripts: ['js/shop.js'], ecwid: 'eager',
     };
   });
 }
