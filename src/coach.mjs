@@ -43,6 +43,15 @@ export const coach = {
       logo: { file: 'cluttercleaner-RGB_reverse-copy-scaled.png', alt: 'clutter cleaner', dark: true },
     },
   ],
+  // Shown only on /moving-coach/. Partner cards are added later; until then the
+  // section is heading, intro, and join line only.
+  referralPartners: {
+    title: 'Referral Partners',
+    intro: 'Looking for movers or a move manager? These partners use TAG-A-ROOM to keep moves organized, and their customers get 10% off TAG-A-ROOM labels.',
+    join: 'Are you a mover or move manager who wants to be listed here? Add the organized moving page to your website and we\'ll set you up with your own discount code and a listing.',
+    contactLabel: 'Contact TAG-A-ROOM',
+    contactHref: 'https://tagaroom.com/contact',
+  },
 };
 
 // Company pages (old /dd-moving-and-storage/, /fantastic-moves/, /firefightings-finest/).
@@ -124,6 +133,20 @@ export function coachPage(page, { footer }) {
     </section>`).join('\n    ')}
   </div>
 </div>
-
+${page.referralPartners ? referralPartnersSection(page.referralPartners) : ''}
 ${footer}`;
+}
+
+// Heading, intro, and join line only. No partner cards or market headings until names arrive.
+// .rp-grid uses 1 / 2 / 3 columns so later cards can fill complete rows.
+function referralPartnersSection(rp) {
+  return `
+<section class="rp-body" aria-labelledby="rp-title">
+  <div class="rp-wrap">
+    <h2 class="mc-title" id="rp-title">${esc(rp.title)}</h2>
+    <p class="rp-intro">${esc(rp.intro)}</p>
+    <p class="rp-join">${esc(rp.join)} <a href="${esc(rp.contactHref)}">${esc(rp.contactLabel)}</a></p>
+  </div>
+</section>
+`;
 }
