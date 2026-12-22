@@ -47,7 +47,7 @@ export const coach = {
   // section is heading, intro, and join line only.
   referralPartners: {
     title: 'Referral Partners',
-    intro: 'Looking for movers or a move manager? These partners use TAG-A-ROOM to keep moves organized, and their customers get 10% off TAG-A-ROOM labels with the code below.',
+    intro: 'Looking for movers or a move manager? These partners use TAG-A-ROOM to keep moves organized, and their customers get 10% off TAG-A-ROOM labels.',
     join: 'Are you a mover or move manager who wants to be listed here? Add the organized moving page to your website and we\'ll set you up with your own discount code and a listing.',
     contactLabel: 'Contact TAG-A-ROOM',
     contactHref: 'https://tagaroom.com/contact',
