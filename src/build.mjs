@@ -166,6 +166,7 @@ function build() {
   }
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
   fs.copyFileSync(path.join(ROOT, 'src/cc6dd13c9360600e3225aa7e5d9a8be8.txt'), path.join(OUT, 'cc6dd13c9360600e3225aa7e5d9a8be8.txt')); // IndexNow key
+  fs.copyFileSync(path.join(ROOT, 'src/llms.txt'), path.join(OUT, 'llms.txt'));
   writeOldSiteReport();
   console.log(`Built ${written.length} pages, ${refs.size} assets${missing ? `, ${missing} missing` : ''}, ${sheet.rules.size} hover/focus rules.`);
 }
