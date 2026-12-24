@@ -40,6 +40,8 @@ export const IN_BODY_LINKS = {
     ["A calmer move for the whole family.", "whole family", "moving-with-kids-over-winter-break.html"],
   ],
   'blog/winter-pack-outs-after-burst-pipes-labeling-contents.html': [
+    // IL-1207-TAR: storage unit -> /storage-unit-labels
+    ["a garage, a truck, a storage unit, a cleaning facility", "storage unit", "storage-unit-labels.html"],
     ["n Box Content Labels, ", "Box Content Labels", "shop/box-content-labels.html"],
     ["e Alert Labels f", "Alert Labels", "shop/alert-labels.html"],
     ["f our restoration companies page,", "restoration companies", "for/restoration-companies.html"],
@@ -151,6 +153,8 @@ export const IN_BODY_LINKS = {
   ],
   // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'blog/realtor-closing-gift-guide-practical-moving-solutions.html': [
+    // IL-1207-TAR: packing labels -> /shop/moving-packing-labels
+    ["Choose practical moving solutions like color-coded packing labels", "packing labels", "shop/moving-packing-labels.html"],
     ["Tag-A-Room moving labels stand out as an exceptional solution", "Tag-A-Room moving labels", "shop/moving-label-systems.html"],
 
     ['Present the gift once they get a loan approval or when an offer is accepted by the seller.', 'loan approval', 'blog/loan-approval-borrower-gift.html'],
@@ -165,6 +169,9 @@ export const IN_BODY_LINKS = {
   // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'shop/color-coding-labels.html': [
     ["Color coding labels are part of the TAG-A-ROOM line of moving labels", "moving labels", "shop/moving-label-systems.html"],
+  ],  // IL-1207-TAR (Dec 24, 2026): link existing words to the packing labels and storage unit labels pages
+  'numbered-box-inventory-labels-long-distance-moves.html': [
+    ["No. A storage unit stays put, and the goal is finding things later.", "storage unit", "storage-unit-labels.html"],
   ],
 };
 
