@@ -38,8 +38,18 @@ const footerPatches = {
 const POST = slug => `Blog%20Post.dc.html?post=${slug}`;
 const FOR = ['For Professional Movers', 'For Realtors', 'For Mortgage Companies', 'For Restoration Companies', 'For Move Managers and Organizers', 'For Apartments and Property Managers', 'For DIY Families'].map(n => encodeURI(n) + '.dc.html');
 
+// Organization JSON-LD for the homepage, About and Contact pages (AI-review gap: no JSON-LD). Facts from the live /contact page.
+const TAR_ORG = {
+  '@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://tagaroom.com/#organization',
+  name: 'TAG-A-ROOM', url: 'https://tagaroom.com/', logo: 'https://tagaroom.com/uploads/logo-1790711738779-iq0a.webp',
+  email: 'info@tagaroom.com', telephone: '+1-210-564-0147',
+  address: { '@type': 'PostalAddress', streetAddress: '11031 Perrin Beitel', addressLocality: 'San Antonio', addressRegion: 'TX', postalCode: '78217', addressCountry: 'US' },
+  contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+1-210-564-0147', email: 'info@tagaroom.com' },
+  sameAs: ['https://www.facebook.com/tagaroom/', 'https://www.instagram.com/tagaroom/'],
+};
 const home = {
   design: 'Homepage', out: 'index.html', scripts: ['js/home.js'], ecwid: 'preconnect',
+  jsonLd: TAR_ORG,
   title: 'TAG-A-ROOM® | Professional Color-Coded Moving Labels',
   description: 'TAG-A-ROOM®, the original creator of the color-coded moving and storage label system. Professional moving labels trusted by movers and real estate pros. Made in USA, supports veterans.',
   patches: {
@@ -89,6 +99,7 @@ const shopPatches = {
     // Ecwid's featured products are re-rendered by shop.js from this template.
     ['<sc-if value="{{ hasFeatured }}" hint-placeholder-val="{{ false }}">\n<div style="background:#F5F7FA', '<sc-if value="{{ hasFeatured }}">\n<div data-featured hidden style="background:#F5F7FA'],
     ['<sc-for list="{{ featured }}" as="f" hint-placeholder-count="1">', '<template data-featured-tpl><sc-for list="{{ featured }}" as="f">'],
+    ['letter-spacing:-.01em">{{ f.price }}</div>', 'letter-spacing:-.01em" data-featured-price>{{ f.price }}</div>'],
     ['  </sc-for>\n</section></div>\n</sc-if>', '  </sc-for></template>\n</section></div>\n</sc-if>'],
   ],
   script: [
@@ -96,7 +107,7 @@ const shopPatches = {
     ['title: pg.t, tagline: pg.g,', 'title: pg.t, catId: pg.id || \'\', tagline: pg.g,'],
   ],
 };
-const FEATURED_TOKEN = { id: 0, title: '__TITLE__', href: '#', img: '', price: '__PRICE__' };
+const FEATURED_TOKEN = { id: 0, title: '', href: '#', img: '', price: '' };
 
 const cartPatches = {
   template: [
@@ -126,7 +137,7 @@ const cartPatches = {
     ['name: p.name, price: this.money(p.price),', 'name: p.name, variant: p.variant, href: p.href, price: this.money(p.price),'],
   ],
 };
-const CART_TOKEN = [{ id: 'tpl', name: '__NAME__', variant: '__VARIANT__', price: 0, qty: 1, img: '', badge: 'Made in USA', href: '#' }];
+const CART_TOKEN = [{ id: 'tpl', name: '', variant: '', price: 0, qty: 1, img: '', badge: 'Made in USA', href: '#' }];
 
 // Blog posts: Previous / Next links under the article.
 const postPatches = {
@@ -236,7 +247,7 @@ function list() {
     { design: 'Cart', out: 'cart.html', title: T('Your Cart'), scripts: ['js/cart.js'], ecwid: 'eager', patches: cartPatches,
       state: { items: CART_TOKEN },
       description: 'Review your TAG-A-ROOM® cart. Free shipping on all orders; checkout is secure.' },
-    { design: 'About Us', out: 'about.html', title: T('About Us'),
+    { design: 'About Us', out: 'about.html', jsonLd: TAR_ORG, title: T('About Us'),
       description: 'TAG-A-ROOM®: the original color-coded moving and storage label system, built by a mover, supporting veterans and trusted nationwide.' },
     { design: 'Label Benefits', out: 'label-benefits.html', title: T('Label Benefits'),
       description: 'Color-coded labels tell movers exactly where every box goes, so unloading is faster, less gets lost and moving day is calmer.' },
@@ -254,7 +265,7 @@ function list() {
   }
 
   pages.push({
-    design: 'Contact Us', out: 'contact.html', title: T('Contact Us'), scripts: ['js/contact.js'],
+    design: 'Contact Us', out: 'contact.html', jsonLd: TAR_ORG, title: T('Contact Us'), scripts: ['js/contact.js'],
     description: 'Questions about TAG-A-ROOM labels, bulk pricing or custom branding? Call (210) 564-0147 or send our San Antonio team a message.',
     patches: { template: [
       // FAQ links go to this site's policy pages; open them in the same tab.

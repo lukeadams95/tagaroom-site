@@ -81,7 +81,7 @@
       title.href = f.href;
       title.textContent = f.title;
       title.addEventListener('click', open);
-      Array.from(card.querySelectorAll('div')).find(d => d.textContent === '__PRICE__').textContent = f.price;
+      card.querySelector('[data-featured-price]').textContent = f.price;
       let qty = 1;
       const qtyEl = card.querySelector('[data-click="down"] + span');
       const setQty = n => { qty = Math.max(1, n); qtyEl.textContent = qty; };
