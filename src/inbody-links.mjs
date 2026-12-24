@@ -8,7 +8,10 @@ import { esc } from './lib/dc.mjs';
 
 export const IN_BODY_LINKS = {
   // CP-104 (Dec 8, 2026): link to the professional movers winter blog
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'blog/why-labeling-boxes-by-room-makes-your-move-faster-and-easier.html': [
+    ["Using Tag-A-Room's color-coded moving labels is the easiest way", "moving labels", "shop/moving-label-systems.html"],
+
     ["For professional movers, the labeling system helps them do their job more efficiently, ensuring everything is in its place when they finish unloading.", "professional movers", "blog/professional-movers-color-coded-labels-winter-moves.html"],
   ],
   // CP-104 (Dec 8, 2026): in-body links of the new professional movers winter post
@@ -95,14 +98,20 @@ export const IN_BODY_LINKS = {
   'blog/complete-interstate-moving-checklist-2026.html': [
     ['Next, implementing the Tag-A-Room color-coding strategy can greatly reduce confusion during the move.', 'color-coding', 'shop/color-coding-labels.html'],
   ],
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'blog/simplify-your-home-downsizing-journey-with-tag-a-room-moving-labels.html': [
+    ["Tag-A-Room Moving Labels are your ultimate tool for staying organized", "Tag-A-Room Moving Labels", "shop/moving-label-systems.html"],
+
     ["Each color coded label corresponds to a specific room or category, so you'll always know exactly where your items belong.", 'color coded label', 'shop/color-coding-labels.html'],
   ],
   'blog/handling-with-care-the-art-of-protecting-fragile-items-during-your-move.html': [
     ['The idea of protecting fragile items might seem intuitive, but its impact on your move is substantial.', 'fragile', 'shop/alert-labels.html'],
   ],
   // CP-023 loan approval borrower gift post (Nov 2026): its own in-body links, plus one link to it from the realtor gift guide.
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'blog/loan-approval-borrower-gift.html': [
+    ["By the TAG-A-ROOM team. Color-coded moving labels, designed by real movers and made in the USA.", "Color-coded moving labels", "shop/moving-label-systems.html"],
+
     ['You can find all of them on our mortgage companies shop page.', 'mortgage companies shop page', 'shop/mortgage-companies.html'],
     ["If you're closing a lot of loans, you're not ordering one kit at a time. Bulk pricing is available, and you can contact us for custom or bulk orders.", 'contact us', 'contact.html'],
     ['Our realtor moving gift guide covers that side.', 'realtor moving gift guide', 'blog/realtor-closing-gift-guide-practical-moving-solutions.html'],
@@ -140,11 +149,22 @@ export const IN_BODY_LINKS = {
     ["If you're planning a year-end office move, shop office labels and", "shop office labels", "shop/office-labels.html"],
     [" add alert labels for the boxes that have to stand out. Label the desks, the IT, and the files before the tape goes on, and Monday morning gets a lot quieter.", "alert labels", "shop/alert-labels.html"],
   ],
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
   'blog/realtor-closing-gift-guide-practical-moving-solutions.html': [
+    ["Tag-A-Room moving labels stand out as an exceptional solution", "Tag-A-Room moving labels", "shop/moving-label-systems.html"],
+
     ['Present the gift once they get a loan approval or when an offer is accepted by the seller.', 'loan approval', 'blog/loan-approval-borrower-gift.html'],
   ],
   'blog/properly-pack-a-cardboard-box-for-moving-storage.html': [
     ["Add FRAGILE labels on boxes with delicate items to ensure they're handled with care.", 'FRAGILE labels', 'shop/alert-labels.html'],
+  ],
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
+  'blog/use-tag-a-room-labels-to-organize-your-move.html': [
+    ["We always recommend Tag A Room Moving Labels to organize your move.", "Tag A Room Moving Labels", "shop/moving-label-systems.html"],
+  ],
+  // L510 (Dec 24, 2026): link existing "moving labels" words to the moving label systems page
+  'shop/color-coding-labels.html': [
+    ["Color coding labels are part of the TAG-A-ROOM line of moving labels", "moving labels", "shop/moving-label-systems.html"],
   ],
 };
 
