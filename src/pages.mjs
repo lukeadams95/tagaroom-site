@@ -230,9 +230,13 @@ function shopPages() {
       ? { ...shopPatches, template: [...shopPatches.template, ['<!-- CTA band -->', COLOR_CODING_SECTION + '<!-- CTA band -->']] }
       : shopPatches;
     return {
-      design: 'All Products', out: s.out, title: T(v.title),
+      design: 'All Products', out: s.out,
+      // LAG-1207-TAR (L554): titles and meta from the queue line
+      title: isColorCoding ? 'Color Coding Labels for Moving and Storage | TAG-A-ROOM' : isMovingLabelSystems ? 'Color-Coded Moving Label Systems | TAG-A-ROOM' : T(v.title),
       description: isMovingLabelSystems
         ? 'Moving labels for movers: color-coded label kits for moving companies, plus box content and alert labels. Bulk and custom branded packs available.'
+        : isColorCoding
+        ? 'Color coding labels for moving and storage from TAG-A-ROOM, the original creator of the color-coded moving and storage label system. Made in USA.'
         : v.tagline,
       ...(isMovingLabelSystems ? { jsonLd: MOVING_LABEL_SYSTEMS_FAQ } : {}),
       props: { slug: s.slug }, state: { featured: [FEATURED_TOKEN] }, patches, scripts: ['js/shop.js'], ecwid: 'eager',
