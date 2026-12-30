@@ -232,12 +232,8 @@ function shopPages() {
     return {
       design: 'All Products', out: s.out,
       // LAG-1207-TAR (L554): titles and meta from the queue line
-      title: isColorCoding ? 'Color Coding Labels for Moving and Storage | TAG-A-ROOM' : isMovingLabelSystems ? 'Color-Coded Moving Label Systems | TAG-A-ROOM' : T(v.title),
-      description: isMovingLabelSystems
-        ? 'Moving labels for movers: color-coded label kits for moving companies, plus box content and alert labels. Bulk and custom branded packs available.'
-        : isColorCoding
-        ? 'Color coding labels for moving and storage from TAG-A-ROOM, the original creator of the color-coded moving and storage label system. Made in USA.'
-        : v.tagline,
+      title: ({'all':'Moving Labels and Packs | Tag-A-Room','moving-label-systems':'Moving Label Systems for Home and Crews','color-coding-labels':'Color-Coded Moving Labels | Tag-A-Room','marketing-gifts':'Custom Moving Label Gifts for Realtors','professional-movers':'Moving Labels for Professional Movers'})[s.slug] || T(v.title),
+      description: ({'all':'Color-coded moving labels, custom packs, and kits for movers, realtors, and families. Order online or ask about bulk pricing.','moving-label-systems':'Room-by-room label systems that keep boxes organized on moving day. Shop packs for homes, apartments, and professional crews.','color-coding-labels':'Color-coded labels that mark each room so boxes land in the right place. Packs for families, apartments, and moving companies.','marketing-gifts':'Custom-branded moving label packs that make a practical closing or loan-approval gift. Ask about bulk and logo options.','professional-movers':'Label packs built for moving crews, from room labels to alert packs. Ask about bulk pricing for your company.'})[s.slug] || v.tagline,
       jsonLd: isMovingLabelSystems
         ? { '@context': 'https://schema.org', '@graph': [TAR_ORG, MOVING_LABEL_SYSTEMS_FAQ] }
         : TAR_ORG,
@@ -257,8 +253,8 @@ function list() {
       description: 'TAG-A-ROOM®: the original color-coded moving and storage label system, built by a mover, supporting veterans and trusted nationwide.' },
     { design: 'Label Benefits', out: 'label-benefits.html', title: T('Label Benefits'),
       description: 'Color-coded labels tell movers exactly where every box goes, so unloading is faster, less gets lost and moving day is calmer.' },
-    { design: 'Label Templates', out: 'label-templates.html', title: T('Label Templates'),
-      description: 'Free printable label templates for TAG-A-ROOM circle and rectangle labels.' },
+    { design: 'Label Templates', out: 'label-templates.html', title: 'Moving Label Templates | Tag-A-Room',
+      description: 'Printable label templates and ready-made packs for rooms, fragile items, and inventory. Start with a pack or a custom logo.' },
   ];
   for (const a of AUDIENCES) {
     const d = readDesign(fileURLToPath(new URL(`../design/${a.design}.dc.html`, import.meta.url)));
@@ -267,7 +263,10 @@ function list() {
     const store = data.storeCat ? { scripts: ['js/audience-store.js'], ecwid: 'eager', helmetFrom: ['All Products'] } : {};
     // Optional per-page overrides in the design data: metaTitle, metaDescription, and a faq list (FAQPage JSON-LD).
     const jsonLd = (data.faq || []).length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: data.faq.map(([q, an]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: an } })) } : null;
-    pages.push({ design: a.design, out: a.out, title: data.metaTitle || T(a.design), description: data.metaDescription || data.sub, jsonLd, ...store });
+    const previewMeta = {
+      'for/move-managers.html': ['Moving Labels for Move Managers', 'Color-coded packs and custom labels for move managers who need a simple system their clients can follow.'],
+    }[a.out];
+    pages.push({ design: a.design, out: a.out, title: previewMeta ? previewMeta[0] : (data.metaTitle || T(a.design)), description: previewMeta ? previewMeta[1] : (data.metaDescription || data.sub), jsonLd, ...store });
   }
 
   pages.push({

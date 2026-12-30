@@ -101,8 +101,8 @@ export function guideJsonLd(page) {
 
 export const storageUnitLabels = {
   out: 'storage-unit-labels.html',
-  title: 'Color-Coded Storage Unit Labels | TAG-A-ROOM',
-  description: 'Label boxes going into a storage unit so you can find things months later. Color by room or category, list contents, number boxes and post a legend.',
+  title: 'Storage Unit Labels and Inventory Packs',
+  description: 'Label and inventory packs that make storage units easier to search later. Shop systems for homes and professional moves.',
   crumb: 'Storage Unit Labels',
   h1: 'Color-Coded Labels for Storage Units',
   byline: 'From the TAG-A-ROOM team. Our color-coded labels are made in the USA.',
@@ -183,7 +183,7 @@ export const storageUnitLabels = {
 export const seniorMoveManagers = {
   out: 'for/senior-move-managers.html',
   title: 'Moving Labels for Senior Move Managers | TAG-A-ROOM',
-  description: 'Color-coded moving labels for senior move managers. Room, content and alert labels that keep families, helpers and movers on one plan. Made in USA.',
+  description: 'Label systems that help senior move managers keep clients\' belongings organized from pack-out to the new home.',
   crumb: 'Senior Move Managers',
   h1: 'Moving Labels for Senior Move Managers',
   byline: 'From the TAG-A-ROOM team. Our color-coded labels are made in the USA.',
