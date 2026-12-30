@@ -238,7 +238,9 @@ function shopPages() {
         : isColorCoding
         ? 'Color coding labels for moving and storage from TAG-A-ROOM, the original creator of the color-coded moving and storage label system. Made in USA.'
         : v.tagline,
-      ...(isMovingLabelSystems ? { jsonLd: MOVING_LABEL_SYSTEMS_FAQ } : {}),
+      jsonLd: isMovingLabelSystems
+        ? { '@context': 'https://schema.org', '@graph': [TAR_ORG, MOVING_LABEL_SYSTEMS_FAQ] }
+        : TAR_ORG,
       props: { slug: s.slug }, state: { featured: [FEATURED_TOKEN] }, patches, scripts: ['js/shop.js'], ecwid: 'eager',
     };
   });
