@@ -64,7 +64,8 @@ export const IN_BODY_LINKS = {
   'blog/packing-holiday-decorations-so-next-year-is-easy.html': [
     ["TAG-A-ROOM box content labels are made for that.", "box content labels", "shop/box-content-labels.html"],
     ["Shop box content labels", "Shop box content labels", "shop/box-content-labels.html"],
-    ["If you're labeling boxes that are going into a storage unit for a move or a longer hold, we already have a page on color-coded labels for storage units.", "color-coded labels for storage units", "storage-unit-labels.html"],
+    ["If you're labeling boxes that are going into a storage unit for a move or a longer hold, we already have a page on color-coded storage unit labels.", "color-coded storage unit labels", "storage-unit-labels.html"],
+    ["That page is about storage unit labels for boxes going into a storage unit.", "storage unit labels", "storage-unit-labels.html"],
     ["Color coding labels help you see the group from across the garage.", "Color coding labels", "shop/color-coding-labels.html"],
     ["You can shop box content labels and", "shop box content labels", "shop/box-content-labels.html"],
     ["and color coding labels on the site.", "color coding labels", "shop/color-coding-labels.html"],

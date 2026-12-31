@@ -104,7 +104,7 @@ export const storageUnitLabels = {
   title: 'Color-Coded Storage Unit Labels | TAG-A-ROOM',
   description: 'Label boxes going into a storage unit so you can find things months later. Color by room or category, list contents, number boxes and post a legend.',
   crumb: 'Storage Unit Labels',
-  h1: 'Color-Coded Labels for Storage Units',
+  h1: 'Color-Coded Storage Unit Labels',
   byline: 'From the TAG-A-ROOM team. Our color-coded labels are made in the USA.',
   image: 'assets/color-coding.webp',
   tldr: [{ b: 'The short version:' }, " Give each room or category one color, write what's inside before you tape the box, put labels on the sides (not just the top), number every box and keep a master list. Then post a legend at the front of the unit. That's the whole system, and TAG-A-ROOM labels are built for it."],
