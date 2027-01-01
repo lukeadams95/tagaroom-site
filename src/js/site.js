@@ -131,5 +131,60 @@
     go();
   }
 
+  /* ---------- Ecwid ecommerce events -> GA4 ----------
+     Purchase fires when Ecwid reports a placed order. generate_lead fires once
+     per checkout when checkout has the shopper's email. Contact-form
+     generate_lead stays in contact.js. */
+  function sendGa(name, params) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+  }
+  function orderItems(order) {
+    const items = order && Array.isArray(order.items) ? order.items : [];
+    return items.map(it => ({
+      item_id: String(it.productId || it.id || ''),
+      item_name: it.name || '',
+      quantity: it.quantity || 1,
+      price: typeof it.price === 'number' ? it.price : undefined,
+    }));
+  }
+  function trackEcwidGa4() {
+    if (trackEcwidGa4.done) return;
+    if (!document.getElementById('ecwid-script')) return;
+    trackEcwidGa4.done = true;
+    onApi().then(Ecwid => {
+      if (Ecwid.OnOrderPlaced && typeof Ecwid.OnOrderPlaced.add === 'function') {
+        Ecwid.OnOrderPlaced.add(order => {
+          if (!order) return;
+          const id = String(order.orderNumber || order.vendorOrderNumber || order.id || '');
+          try {
+            if (id && sessionStorage.getItem('tar_purchase_' + id)) return;
+            if (id) sessionStorage.setItem('tar_purchase_' + id, '1');
+          } catch (e) {}
+          sendGa('purchase', {
+            transaction_id: id,
+            value: typeof order.total === 'number' ? order.total : undefined,
+            currency: order.currency || 'USD',
+            items: orderItems(order),
+          });
+        });
+      }
+      const lead = (order) => {
+        const email = order && (order.email || (order.customer && order.customer.email));
+        if (!email) return;
+        try {
+          if (sessionStorage.getItem('tar_ecwid_lead')) return;
+          sessionStorage.setItem('tar_ecwid_lead', '1');
+        } catch (e) {}
+        sendGa('generate_lead', { form_name: 'ecwid_checkout', method: 'ecwid' });
+      };
+      if (Ecwid.OnCheckoutStepChanged && typeof Ecwid.OnCheckoutStepChanged.add === 'function') {
+        Ecwid.OnCheckoutStepChanged.add(() => {
+          if (Ecwid.Cart && Ecwid.Cart.get) Ecwid.Cart.get(lead);
+        });
+      }
+    }).catch(() => {});
+  }
+  trackEcwidGa4();
+
   window.TAR = { loadEcwid, mountStore, onApi, setCount, routeCartToCartPage, config: CFG };
 })();
